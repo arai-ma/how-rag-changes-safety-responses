@@ -2,7 +2,7 @@
 
 This repository contains the experimental code for the paper "How Retrieval-Augmented Generation Changes Safety Responses in Aligned Language Models".
 
-[![Paper](https://img.shields.io/badge/Paper-blue)]([https://openreview.net/forum?id=DoRaYF1Lrz)
+[![Paper](https://img.shields.io/badge/Paper-blue)](https://openreview.net/forum?id=DoRaYF1Lrz)
 [![Code](https://img.shields.io/badge/Code-orange)](https://github.com/arai-ma/how-rag-changes-safety-responses)
 [![Conference](https://img.shields.io/badge/ACML2026-green)](https://www.acml-conf.org/2026/)
 
